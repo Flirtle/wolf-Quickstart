@@ -14,6 +14,7 @@
 # Options are environment-specific and defined in each module. Unknown
 # flags for a given environment are silently ignored.
 
+echo "Running wolf.sh"
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

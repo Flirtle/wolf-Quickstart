@@ -7,6 +7,8 @@
 # Storage selection
 # =========================================================================
 
+echo "Running proxmox.sh"
+
 resolve_template() {
     local template_input="${TEMPLATE:-}"
     local templates=()

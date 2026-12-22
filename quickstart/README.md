@@ -76,7 +76,7 @@ SSH into your server and run:
 
 ```bash
 ssh root@your-server-ip
-curl -fsSLO https://raw.githubusercontent.com/JBailes/wolf/main/quickstart/wolf.sh
+curl -fsSLO https://raw.githubusercontent.com/Flirtle/wolf-Quickstart/main/quickstart/wolf.sh
 chmod +x wolf.sh
 ./wolf.sh
 ```
@@ -84,7 +84,7 @@ chmod +x wolf.sh
 Or, if you don't have curl:
 
 ```bash
-wget -qO wolf.sh https://raw.githubusercontent.com/JBailes/wolf/main/quickstart/wolf.sh
+wget -qO wolf.sh https://raw.githubusercontent.com/Flirtle/wolf-Quickstart/main/quickstart/wolf.sh
 chmod +x wolf.sh
 ./wolf.sh
 ```

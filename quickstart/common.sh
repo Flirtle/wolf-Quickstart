@@ -3,6 +3,8 @@
 #
 # Sourced by wolf.sh and environment-specific scripts. Not run directly.
 
+echo "Running common.sh"
+
 # =========================================================================
 # Defaults (set once, not overwritten if already set by caller)
 # =========================================================================
